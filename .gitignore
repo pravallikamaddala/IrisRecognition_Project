@@ -1,0 +1,14 @@
+# Dataset (too large for GitHub)
+CASIA1/
+
+# Model files
+model/
+*.h5
+*.pkl
+
+# Word documents (not needed in GitHub)
+*.docx
+
+# Python cache
+__pycache__/
+*.pyc
